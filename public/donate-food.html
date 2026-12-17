@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Food - FoodBridge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="nav">
+        <a class="logo" href="index.html">🥬 FoodBridge</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="donor-dashboard.html">Dashboard</a>
+            <a href="my-donations.html">My Donations</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <div class="form-card">
+        <h2>Donate Food</h2>
+        <p>Fill in the food donation details.</p>
+
+        <div id="formMessage"></div>
+
+        <form id="donationForm">
+
+            <label>Donor Name</label>
+            <input type="text" name="donorName" required>
+
+            <label>Food Name</label>
+            <input type="text" name="foodName" required>
+
+            <label>Food Category</label>
+            <select name="foodCategory" required>
+                <option value="">Select Category</option>
+                <option>Cooked Food</option>
+                <option>Fruits</option>
+                <option>Vegetables</option>
+                <option>Bakery</option>
+                <option>Packaged Food</option>
+                <option>Other</option>
+            </select>
+
+            <label>Quantity</label>
+            <input type="text" name="quantity" required>
+
+            <label>Description</label>
+            <textarea name="description"></textarea>
+
+            <label>Pickup Address</label>
+            <input type="text" name="pickupAddress" required>
+
+            <label>Expiry Date</label>
+            <input type="date" name="expiryDate" required>
+
+            <button class="btn" type="submit">Submit Donation</button>
+        </form>
+    </div>
+</main>
+
+<footer>FoodBridge | Share Food | Spread Kindness</footer>
+
+</body>
+</html>
